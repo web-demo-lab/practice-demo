@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>水产品数字展示 · 夏商水产集团参访实践</title>
+  <meta name="description" content="暑期社会实践 —— 厦门夏商集团水产品全产业链参访记录" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Manrope:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ============== Loading Screen ============== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-wave"></div>
+      <div class="loader-text">
+        <span>水</span><span>产</span><span>品</span><span>数</span><span>字</span><span>展</span><span>示</span>
+      </div>
+      <div class="loader-progress"><span></span></div>
+    </div>
+  </div>
+
+ 
+  
+
+  <!-- ============== Navigation ============== -->
+  <nav class="nav" id="nav">
+    <div class="nav-wrap">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M2 20 Q8 14 16 20 T30 20" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <path d="M2 25 Q8 19 16 25 T30 25" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.6"/>
+            <circle cx="16" cy="9" r="3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>夏商</strong>
+          <em>水产品数字展示</em>
+        </span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#arrival" data-num="01">抵达夏商</a></li>
+        <li><a href="#traceability" data-num="02">追溯流程</a></li>
+        <li><a href="#trading" data-num="03">交易中心</a></li>
+        <li><a href="#cold" data-num="04">自贸冷库</a></li>
+        <li><a href="#ecommerce" data-num="05">电商基地</a></li>
+        <li><a href="#exchange" data-num="06">参访交流</a></li>
+        <li><a href="#gallery" data-num="07">光影足迹</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============== Hero ============== -->
+ <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-gradient"></div>
+    <div class="hero-bubbles" id="heroBubbles"></div>
+
+    <div class="hero-content">
+      
+    
+      <h1 class="hero-title" data-reveal>
+        <span class="line line-1">从<span class="word-emph">蔚蓝</span>海洋</span>
+        <span class="line line-2">到<span class="word-emph">民生</span>餐桌</span>
+      </h1>
+
+      <p class="hero-sub" data-reveal>
+        走进厦门夏商集团，溯源一尾鱼从远洋到舌尖的全链路<br/>
+        见证水产品数字化的产业新图景
+      </p>
+
+      <div class="hero-meta" data-reveal>
+        <div class="meta-item">
+          <span class="meta-label">参访主体</span>
+          <span class="meta-value">"E"路逐梦实践队</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <span class="meta-label">实践地点</span>
+          <span class="meta-value">福建 · 厦门</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <span class="meta-label">参访单位</span>
+          <span class="meta-value">夏商水产集团</span>
+        </div>
+      </div>
+
+      <div class="hero-cta" data-reveal>
+        <a href="#arrival" class="btn btn-primary">
+          <span>开始探索</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#traceability" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9"/><path d="M3 4v5h5"/></svg>
+          <span>追溯流程</span>
+        </a>
+      </div>
+    </div>
+
+    
+  </section>
+
+  <!-- ============== Section 1: 抵达夏商 ============== -->
+  <section class="section section-arrival" id="arrival">
+    <div class="arrival-bg-text">ARRIVAL</div>
+    <div class="container">
+      <div class="arrival-grid">
+        <div class="arrival-left" data-reveal>
+          <div class="section-tag">
+            <span class="tag-num">01</span>
+            <span class="tag-line"></span>
+            <span class="tag-text">抵达夏商</span>
+          </div>
+
+          <h2 class="section-title">
+            走进<span class="title-accent">夏商</span><br/>
+            解码<span class="title-accent">蓝色</span>产业
+          </h2>
+
+          <p class="section-lead">
+            盛夏七月，"E"路逐梦实践队一行抵达夏商水产集团总部。迎接我们的，是讲解员温和的笑容与墙上那幅缓缓展开的"夏商水产集团"——一场关于水产品全链路溯源的研学之旅，就此启程。
+          </p>
+
+          <div class="arrival-quote">
+            <svg class="quote-mark" viewBox="0 0 40 40" fill="currentColor">
+              <path d="M10 22c0-6 4-10 10-12v4c-3 1-5 3-5 6h5v10H10V22zm15 0c0-6 4-10 10-12v4c-3 1-5 3-5 6h5v10H25V22z"/>
+            </svg>
+            <p>夏商水产集团一路走来，走进千家万户，带来百姓欢乐。</p>
+            <cite>—— 夏商水产集团</cite>
+          </div>
+        </div>
+
+         <div class="arrival-right">
+          <div class="arrival-visual" data-reveal>
+            <div class="visual-frame">
+              <div class="visual-carousel" id="arrivalCarousel">
+                <div class="visual-slide is-active" style="background-image:url('p1.jpg')"></div>
+                <div class="visual-slide" style="background-image:url('p26.jpg')"></div>
+                <div class="visual-slide" style="background-image:url('p27.jpg')"></div>
+                <div class="visual-slide" style="background-image:url('p28.jpg')"></div>
+                <div class="visual-overlay"></div>
+                <div class="visual-caption">
+                  <span class="visual-caption-num">01 / 04</span>
+                  <span class="visual-caption-text">夏商水产集团总部</span>
+                </div>
+              </div>
+              <button class="visual-arrow visual-arrow-prev" aria-label="上一张">‹</button>
+              <button class="visual-arrow visual-arrow-next" aria-label="下一张">›</button>
+              <div class="visual-dots">
+                <button class="visual-dot is-active" data-index="0" aria-label="第1张"></button>
+                <button class="visual-dot" data-index="1" aria-label="第2张"></button>
+                <button class="visual-dot" data-index="2" aria-label="第3张"></button>
+                <button class="visual-dot" data-index="3" aria-label="第4张"></button>
+              </div>
+              <div class="visual-badge">
+                <span>XIASHANG</span>
+                <span>GROUP</span>
+              </div>
+              <div class="visual-corners">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+
+           
+             
+
+          <div class="arrival-stats" data-reveal>
+            <div class="stat-block">
+              <div class="stat-num-big">30<span>+</span></div>
+              <div class="stat-text">年深耕民生</div>
+            </div>
+             <div class="stat-block">
+              <div class="stat-num-big">80<span>%</span><span>+</span></div>
+              <div class="stat-text">厦门水产供应</div>
+            </div>
+            <div class="stat-block">
+              <div class="stat-num-big">100<span>%</span></div>
+              <div class="stat-text">食安溯源覆盖</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Section 2: 食品安全追溯流程 ============== -->
+  <section class="section section-traceability" id="traceability">
+    <div class="trace-bg-grid"></div>
+    <div class="container">
+      <div class="trace-head" data-reveal>
+        <div class="section-tag">
+          <span class="tag-num">02</span>
+          <span class="tag-line"></span>
+          <span class="tag-text">食品安全追溯</span>
+        </div>
+        <h2 class="section-title">
+          一尾鱼<span class="title-accent">六道关</span><br/>
+          全链路<span class="title-accent">数字化</span>溯源
+        </h2>
+        <p class="section-lead">
+         讲解员为我们展开了一幅“从海洋源头到终端客户”的全景画卷。夏商水产设置进场、检测、交易、凭证、出场、溯源六道管控关卡，搭建全链条数字化追溯体系，做到来源可溯、去向可追、责任可究，每件水产都拥有专属“数字身份证”，新鲜直达千家万户。
+        </p>
+      </div>
+
+      <div class="trace-timeline">
+        <div class="trace-line"></div>
+        <div class="trace-line-progress" id="traceProgress"></div>
+
+        <div class="trace-step" data-step="1" data-reveal>
+          <div class="step-card">
+            <div class="step-head">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12c4 0 6-4 6-8 0 4 2 8 6 8M3 12c4 0 6 4 6 8 0-4 2-8 6-8"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
+              </span>
+              <span class="step-num">STEP 01</span>
+            </div>
+            <h3>预申报+进场查验</h3>
+            <p>水产品种、水产来源、水产数量、车辆信息、承诺达标、合格证、检验证明、进货凭证。</p>
+            <div class="step-tags">
+              <span>入场信息</span>
+            </div>
+          </div>
+          <div class="step-dot"></div>
+        </div>
+
+        <div class="trace-step" data-step="2" data-reveal>
+          <div class="step-dot"></div>
+          <div class="step-card">
+            <div class="step-head">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </span>
+              <span class="step-num">STEP 02</span>
+            </div>
+            <h3>日常抽检+样本检验</h3>
+            <p>样本自动编号、抽检结果、检验后处理。</p>
+            <div class="step-tags">
+              <span>检验信息</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trace-step" data-step="3" data-reveal>
+          <div class="step-card">
+            <div class="step-head">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>
+              </span>
+              <span class="step-num">STEP 03</span>
+            </div>
+            <h3>场内交易</h3>
+            <p>产品品种，产品来源，检测信息，产品数量，车辆信息，产品流向。</p>
+            <div class="step-tags">
+              <span>交易信息</span>
+            </div>
+          </div>
+          <div class="step-dot"></div>
+        </div>
+
+        <div class="trace-step" data-step="4" data-reveal>
+          <div class="step-dot"></div>
+          <div class="step-card">
+            <div class="step-head">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h10v10H7z"/><path d="M7 12h10M12 7v10"/></svg>
+              </span>
+              <span class="step-num">STEP 04</span>
+            </div>
+            <h3>打印上市凭证</h3>
+            <p>二维码打印、IC卡打印。</p>
+            <div class="step-tags">
+              <span>上市凭证</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trace-step" data-step="5" data-reveal>
+          <div class="step-card">
+            <div class="step-head">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M12 2v20"/><circle cx="12" cy="12" r="10"/></svg>
+              </span>
+              <span class="step-num">STEP 05</span>
+            </div>
+            <h3>票据查验+人工查验</h3>
+            <p>出场信息，出门䅲查，车辆信息，货物信息。</p>
+            <div class="step-tags">
+              <span>出场信息</span>
+            </div>
+          </div>
+          <div class="step-dot"></div>
+        </div>
+
+        <div class="trace-step" data-step="6" data-reveal>
+          <div class="step-dot"></div>
+          <div class="step-card">
+            <div class="step-head">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+              </span>
+              <span class="step-num">STEP 06</span>
+            </div>
+            <h3>公众溯源</h3>
+            <p>来源信息，检测信息，流向信息。</p>
+            <div class="step-tags">
+              <span>溯源信息</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Section 3: 国际水产交易中心 ============== -->
+  <section class="section section-trading" id="trading">
+    <div class="trading-waves"></div>
+    <div class="container">
+      <div class="trading-head" data-reveal>
+        <div class="section-tag">
+          <span class="tag-num">03</span>
+          <span class="tag-line"></span>
+          <span class="tag-text">夏商国际水产交易中心</span>
+        </div>
+        <h2 class="section-title">
+          近海远洋<span class="title-accent">货源</span>齐聚<br/>
+          新鲜海产<span class="title-accent">直达</span>万家
+        </h2>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-item bento-hero" data-reveal>
+          <div class="bento-image" style="background-image:url(p2.jpg)"></div>
+          <div class="bento-content">
+            <span class="bento-eyebrow">XIASHANG · AQUATIC HUB</span>
+            <h3>夏商国际水产交易中心</h3>
+            <p>总投资约‌10.5 亿元‌，总建筑面积约‌20 万平方米‌，被列为厦门市重点民生工程。</p>
+            <div class="bento-stats">
+              <div><strong>20<small>万㎡</small></strong><span>总建筑面积</span></div>
+              <div><strong>200<small>+</small></strong><span>水产品种类</span></div>
+              <div><strong>600<small>+</small></strong><span>入驻商户</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="bento-item bento-tall" data-reveal>
+          <div class="bento-illust">
+            <svg viewBox="0 0 120 120" fill="none">
+              <circle cx="60" cy="60" r="50" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+              <circle cx="60" cy="60" r="35" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+              <circle cx="60" cy="60" r="20" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+              <circle cx="60" cy="60" r="6" fill="currentColor"/>
+              <path d="M60 10 L60 25 M60 95 L60 110 M10 60 L25 60 M95 60 L110 60" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>海鲜品类<br/>全覆盖</h3>
+          <ul class="bento-list">
+            <li>远洋深海鱼</li>
+            <li>虾蟹贝类</li>
+            <li>冰鲜水产</li>
+            <li>活鲜冷链</li>
+            <li>加工冻品</li>
+          </ul>
+        </div>
+
+      
+       <a href="#" class="photo-card bento-small" data-reveal>
+          <div class="photo-inner" style="background-image:url(p3.jpg)" ></div>
+       </a>
+
+       <a href="#" class="photo-card bento-small" data-reveal>
+          <div class="photo-inner" style="background-image:url(p4.jpg)" ></div>
+       </a>
+
+       <a href="#" class="photo-card bento-small" data-reveal>
+          <div class="photo-inner" style="background-image:url(p5.jpg)" ></div>
+       </a>
+
+
+       
+  </section>
+
+  <!-- ========= Section 4: 自贸区夏商水产冷库 ============== -->
+ <section class="section section-cold" id="cold">
+    <canvas class="cold-snow" id="coldSnow"></canvas>
+    <div class="cold-overlay"></div>
+    <div class="container">
+      <div class="cold-head" data-reveal>
+        <div class="section-tag cold-tag">
+          <span class="tag-num">04</span>
+          <span class="tag-line"></span>
+          <span class="tag-text">自贸区夏商水产冷库</span>
+        </div>
+        <h2 class="section-title light">
+          <span class="title-accent">数字冷链心脏</span>
+        </h2>
+        <p class="section-lead light">
+          走进自贸区夏商水产冷库，瞬间进入"冰封世界"。这里储存着去往各地的优质水产品，配备智能化温控系统，是厦门领先的水产冷链枢纽。
+        </p>
+      </div>
+       <div class="cold-grid">
+        <div class="hex-card hex-large" data-reveal>
+          <div class="hex-bg"></div>
+          <div class="hex-content">
+            <div class="hex-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2v20M4 6l16 12M4 18l16-12"/>
+              </svg>
+            </div>
+             <h3>恒温冷藏库</h3>
+            <div class="hex-temp">-<span data-count="18">0</span>℃</div>
+            <p>短期周转专属，智能调控。</p>
+            
+              <span></span>
+            
+          </div>
+        </div>
+
+      <div class="hex-card hex-image" data-reveal>
+          <div class="hex-bg"></div>
+          <div class="hex-image-inner" style="background-image:url(p6.jpg)">
+            <div class="hex-image-shade"></div>
+          </div>
+          <br><br><br><br><br><br><br>
+          <br><br><br><br>
+      </div>
+
+        <div class="hex-card hex-image" data-reveal>
+          <div class="hex-bg"></div>
+          <div class="hex-image-inner" style="background-image:url(p7.jpg)">
+            <div class="hex-image-shade"></div>
+          </div>
+          <br><br><br><br><br><br><br>
+          <br><br><br><br>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Section 5: 电商基地 ============== -->
+  <section class="section section-ecom" id="ecommerce">
+    <div class="ecom-blobs">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="container">
+      <div class="ecom-head" data-reveal>
+        <div class="section-tag">
+          <span class="tag-num">05</span>
+          <span class="tag-line"></span>
+          <span class="tag-text">夏商水产集团电商基地</span>
+        </div>
+        <h2 class="section-title">
+          一块屏幕<br/>
+          <span class="title-accent">链接</span>万千餐桌
+        </h2>
+        <p class="section-lead">
+          在夏商水产集团电商基地，实践队见证了"水产品+互联网"的结合。从直播间到发货仓，从订单到送达，每一秒都在被数字化重新定义。
+        </p>
+      </div>
+
+
+         <div class="dashboard-row">
+          <div class="dash-card dash-feature dash-image-card" data-reveal>
+           
+            <h3>智能直播</h3>
+            <p>多账号直播，从源头到镜头，让消费者"看见"每一条鱼的故事。</p>
+            <div class="feature-image">
+              <img src="p8.jpg" loading="lazy"/>
+              
+            </div>
+          </div>
+
+          <div class="dash-card dash-feature dash-image-card" data-reveal>
+           
+            <h3>备货仓</h3>
+            <p>备货仓完成每日发货</p>
+            <div class="feature-image">
+              <img src="p9.jpg"  loading="lazy"/>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-row">
+          <div class="dash-card dash-feature dash-image-card" data-reveal>
+           
+            <h3>电商基地</h3>
+            <p>为各种水产商户提供平台</p>
+            <div class="feature-image">
+              <img src="p10.jpg" loading="lazy"/>
+              
+            </div>
+          </div>
+
+          <div class="dash-card dash-feature dash-image-card" data-reveal>
+            
+            <h3>海产直播间</h3>
+            <p>新鲜海产，从这里直达您家。</p>
+            <div class="feature-image">
+              <img src="p11.jpg"  loading="lazy"/>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Section 6: 参访交流会 ============== -->
+  <section class="section section-exchange" id="exchange">
+    <div class="exchange-paper"></div>
+    <div class="container">
+      <div class="ex-head" data-reveal>
+        <div class="section-tag">
+          <span class="tag-num">06</span>
+          <span class="tag-line"></span>
+          <span class="tag-text">参访交流会</span>
+        </div>
+        <h2 class="section-title">
+          一次<span class="title-accent">双向</span>的<br/>
+          思想奔赴
+        </h2>
+      </div>
+
+
+     <div class="ex-feature ex-feature-full" data-reveal>
+        <div class="ex-feature-inner">
+          <div class="ex-body">
+            <div class="ex-text-col">
+              <span class="ex-eyebrow">EXCHANGE REPORT</span>
+              <h3 class="ex-quote">这场双向的思想奔赴，<br/>让课本知识找到了<br/>真实的产业注脚。</h3>
+              <p class="ex-desc">
+                在夏商水产集团的会议室里，实践队与企业代表围绕冷链物流、电商等议题深入交流。同学们在提问与聆听中，触摸到了行业最前沿的脉搏。
+              </p>
+              <div class="ex-tags">
+                <span class="ex-tag">📍 夏商水产集团总部</span>
+                <span class="ex-tag">🕐 1 小时</span>
+               
+              </div>
+            </div>
+            <div class="ex-photo-col">
+              <div class="ex-photo" data-reveal>
+                <div class="ex-photo-img">
+                  <img src="p12.jpg" alt="参访交流现场" loading="lazy"/>
+                </div>
+                <div class="ex-photo-info">
+                  <div class="ex-photo-title">交流现场</div>
+                  <div class="ex-photo-desc">实践队与企业代表面对面深入探讨</div>
+                </div>
+                <div class="ex-photo-badge">
+                  <span class="live-dot"></span> 交流实拍
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ============== Section 7: 光影足迹 ============== -->
+  <section class="section section-gallery" id="gallery">
+    <div class="container">
+      <div class="gal-head" data-reveal>
+        <div class="section-tag">
+          <span class="tag-num">07</span>
+          <span class="tag-line"></span>
+          <span class="tag-text">光影足迹</span>
+        </div>
+        <h2 class="section-title">
+          把这段<span class="title-accent">奔赴</span>的<br/>
+          日子收进相册
+        </h2>
+        <p class="section-lead">
+          记录下实践队与夏商水产集团相遇的每一个瞬间。
+        </p>
+        
+      </div>
+
+      <div class="gallery-masonry">
+        <a href="#" class="photo-card photo-tall" data-reveal>
+          <div class="photo-inner" style="background-image:url('p13.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">抵达夏商水产集团</span>
+                <span class="cap-text">实践队一行走进夏商水产集团总部，一起观看集团介绍视频，开启研学之旅。</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card" data-reveal>
+          <div class="photo-inner" style="background-image:url('p15.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">聆听讲解员讲解</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+         <a href="#" class="photo-card" data-reveal>
+          <div class="photo-inner" style="background-image:url('p16.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">参访夏商国际水产交易中心</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        
+        <a href="#" class="photo-card" data-reveal>
+          <div class="photo-inner" style="background-image:url('p14.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">观看集团的介绍视频</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card photo-tall" data-reveal>
+          <div class="photo-inner" style="background-image:url('p17.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+   
+                <span class="cap-title">电商基地参观</span>
+                <span class="cap-text">一块屏幕链接万千餐桌。</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card" data-reveal>
+          <div class="photo-inner" style="background-image:url('p18.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">聆听工作人员介绍</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card" data-reveal>
+          <div class="photo-inner" style="background-image:url('p21.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">与帝王蟹互动</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card photo-wide" data-reveal>
+          <div class="photo-inner" style="background-image:url('p19.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">参访交流会现场</span>
+                <span class="cap-text">学子、企业、教师三方对话。</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card" data-reveal>
+          <div class="photo-inner" style="background-image:url('p20.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">队员合影留念</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card" data-reveal>
+          <div class="photo-inner" style="background-image:url('p24.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">进入冷库</span>
+                <span class="cap-text">讲解员讲明进入冷库的注意事项。</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card" data-reveal>
+          <div class="photo-inner" style="background-image:url('p25.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">水产品交易市场</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card photo-tall" data-reveal>
+          <div class="photo-inner" style="background-image:url('p22.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                
+                <span class="cap-title">与龙虾互动</span>
+               
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="photo-card" data-reveal>
+          <div class="photo-inner" style="background-image:url('p23.jpg')">
+            <div class="photo-overlay">
+              <div class="photo-caption">
+                <span class="cap-title">与小鲨鱼近距离互动</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== Back to Top ============== -->
+  <button class="back-to-top" id="backToTop" aria-label="返回顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ============== Lightbox ============== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">×</button>
+    <img id="lightboxImg" alt="" />
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- ============== Footer ============== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">夏商 · 水产品数字展示</div>
+          <p>2026 暑期社会实践<br/>"E"路逐梦实践队 · 夏商水产集团参访</p>
+        </div>
+        <div class="footer-meta">
+          <div>
+            <span>实践时间</span>
+            <strong>2026.07.13</strong>
+          </div>
+          <div>
+            <span>实践地点</span>
+            <strong>福建 · 厦门</strong>
+          </div>
+          <div>
+            <span>参访单位</span>
+            <strong>夏商水产集团</strong>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 "E"路逐梦实践队 · 成果展示</div>
+        
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
